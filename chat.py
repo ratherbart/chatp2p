@@ -14,13 +14,10 @@ def receive_messages(sock):
             if not message:
                 break
 
-            # Aktualnie wpisywany tekst
             current = readline.get_line_buffer()
 
-            # Powrót na początek linii
             print("\r", end="")
 
-            # Wyświetlenie wiadomości
             print(message)
 
             # Ponowne wyświetlenie prompta i wpisanego tekstu
